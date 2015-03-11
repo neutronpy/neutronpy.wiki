@@ -6,7 +6,7 @@ Milestones
 ----------
 There is currently one milestone on Github:
 
-* `0.3 ResLib <https://github.com/neutronpy/neutronpy/milestones/0.3%20ResLib>`_ - contains issues which are ready to be worked on
+* [0.3 ResLib](https://github.com/neutronpy/neutronpy/milestones/0.3%20ResLib) - contains issues which are ready to be worked on
 
 The Reslib milestone will focus on making the Instrument class more pythonic, and implementing additional ResLib features, such as Monte Carlo convolution with the resolution fuctions.
 
