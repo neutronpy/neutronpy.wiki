@@ -14,7 +14,9 @@ In the next release there are several planned features:
 * Space group symmetry operator calculation
     * For use in nuclear & magnetic structure factor calculations
 * Polarized cross section corrections
-* Subtraction of measured background (Data class)
+* Data class upgrades
+    * Subtraction of measured background
+    * Add Spectrometer Angles to Data class
 * Bragg peak finder
 * Refactor code for easier maintenance
     * ex. File IO separated into new module
